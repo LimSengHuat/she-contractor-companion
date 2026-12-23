@@ -1,0 +1,500 @@
+{
+  "names": [
+    "Life Saving Rules",
+    "My Safety Commitments",
+    "SafeStart",
+    "No Drugs and Alcohol",
+    "Personal Protective Equipment",
+    "Security",
+    "Housekeeping",
+    "No Knives",
+    "Change Management",
+    "Work Permit / LMRA",
+    "Hot Work",
+    "Electrical Welding Safety",
+    "Electrical Safety",
+    "Tools, Equipment and Machinery",
+    "Piling Work Safety",
+    "Lifting and Hoisting",
+    "Excavation Safety",
+    "Rebar Cutting and Bending",
+    "Openings and Barricades",
+    "Working at Heights",
+    "Mobile Elevated Work Platforms",
+    "Scaffolding Safety",
+    "Ladders Safety",
+    "Lock-out/Tag-out/Try-out",
+    "Line Breaking",
+    "Confined Space Entry",
+    "Traffic Safety",
+    "Transportation Safety",
+    "Compressed Gas Cylinders",
+    "Chemical Safety",
+    "Radioactive Safety",
+    "Environmental Protection",
+    "Safety Signs",
+    "SHE Routine Work Flow"
+  ],
+  "requirements": [
+    [
+      "Apply all relevant Life Saving Rules",
+      "Stop if required controls are missing",
+      "Report unsafe conditions"
+    ],
+    [
+      "Follow approved procedures",
+      "Stop and reassess changes",
+      "Wear PPE and stay clear of the line of fire"
+    ],
+    [
+      "Check rushing, frustration, fatigue and complacency",
+      "Pause and refocus",
+      "Watch the line of fire"
+    ],
+    [
+      "Be fit for work",
+      "Follow alcohol and drug prohibition",
+      "Report impairing medication"
+    ],
+    [
+      "Wear site-required PPE",
+      "Select task-specific protection",
+      "Inspect PPE before use"
+    ],
+    [
+      "Complete induction and use authorized entry",
+      "Display valid access credentials",
+      "Follow restricted-area rules"
+    ],
+    [
+      "Keep access and exits clear",
+      "Store tools safely",
+      "Clean spills promptly"
+    ],
+    [
+      "Prefer approved safer cutters",
+      "Wear suitable cut-resistant gloves",
+      "Obtain exceptions approval"
+    ],
+    [
+      "Stop when scope or conditions change",
+      "Reassess and communicate risks",
+      "Reauthorize affected permits"
+    ],
+    [
+      "Confirm valid permit and JSA",
+      "Complete worksite LMRA",
+      "Verify controls, tools and PPE"
+    ],
+    [
+      "Obtain hot work permit",
+      "Remove or shield combustibles",
+      "Provide fire watch and extinguishers",
+      "Complete required gas testing"
+    ],
+    [
+      "Inspect welding leads and grounding",
+      "Screen nearby people from arc flash",
+      "Control fumes and wear PPE"
+    ],
+    [
+      "Use inspected electrical equipment",
+      "Protect cables",
+      "Isolate power before maintenance"
+    ],
+    [
+      "Inspect guards and emergency stops",
+      "Use trained operators",
+      "Isolate before servicing"
+    ],
+    [
+      "Check ground and nearby structures",
+      "Barricade work area",
+      "Use competent operators"
+    ],
+    [
+      "Use approved lift plan and inspected rigging",
+      "Respect rated capacity",
+      "Barricade lifting zone",
+      "Stay clear of suspended loads"
+    ],
+    [
+      "Identify underground services",
+      "Protect trench walls",
+      "Provide safe access"
+    ],
+    [
+      "Secure rebar and sharp ends",
+      "Use guards and trained operators",
+      "Keep hands clear of pinch points"
+    ],
+    [
+      "Guard or cover openings",
+      "Post warnings",
+      "Inspect barricades"
+    ],
+    [
+      "Use safe platform and fall protection",
+      "Inspect harness and anchors",
+      "Barricade below and plan rescue"
+    ],
+    [
+      "Use trained MEWP operators",
+      "Inspect machine and ground",
+      "Use required restraint and exclusion zone"
+    ],
+    [
+      "Use inspected tagged scaffolds",
+      "Check guardrails and access",
+      "Report damage"
+    ],
+    [
+      "Inspect and secure ladder",
+      "Maintain three points of contact",
+      "Avoid overreaching"
+    ],
+    [
+      "Identify all hazardous energy",
+      "Apply personal locks and tags",
+      "Release energy and verify by try-out"
+    ],
+    [
+      "Verify isolation and handover",
+      "Use PPE and containment",
+      "Stop on unexpected leakage"
+    ],
+    [
+      "Obtain entry permit",
+      "Test atmosphere",
+      "Use attendant and rescue plan"
+    ],
+    [
+      "Follow pedestrian routes",
+      "Observe speed limits",
+      "Avoid reversing blind spots"
+    ],
+    [
+      "Immobilize vehicles during loading",
+      "Control loading zones",
+      "Secure loads"
+    ],
+    [
+      "Secure cylinders upright",
+      "Inspect regulators and hoses",
+      "Use appropriate cylinder carts"
+    ],
+    [
+      "Read labels and SDS",
+      "Segregate incompatible chemicals",
+      "Use PPE and containment"
+    ],
+    [
+      "Obtain prior authorization",
+      "Use qualified personnel",
+      "Establish controlled area"
+    ],
+    [
+      "Segregate waste",
+      "Prevent releases to drains",
+      "Maintain spill kits"
+    ],
+    [
+      "Follow warning and mandatory signs",
+      "Respect barriers",
+      "Know emergency exits"
+    ],
+    [
+      "Verify induction and competency",
+      "Prepare JSA and permits",
+      "Brief, monitor and close out work"
+    ]
+  ],
+  "avoid": [
+    [
+      "Bypassing critical controls",
+      "Assuming work is safe without verification"
+    ],
+    [
+      "Ignoring hazards",
+      "Continuing after unsafe changes"
+    ],
+    [
+      "Taking shortcuts",
+      "Working while fatigued"
+    ],
+    [
+      "Working impaired",
+      "Concealing fit-for-duty concerns"
+    ],
+    [
+      "Using damaged PPE",
+      "Removing PPE in hazard areas"
+    ],
+    [
+      "Sharing passes",
+      "Entering restricted areas"
+    ],
+    [
+      "Blocking exits",
+      "Leaving trip hazards"
+    ],
+    [
+      "Using improvised blades",
+      "Cutting toward the body"
+    ],
+    [
+      "Using obsolete assessment",
+      "Changing methods without approval"
+    ],
+    [
+      "Starting without authorization",
+      "Treating LMRA as paperwork"
+    ],
+    [
+      "Welding near unprotected combustibles",
+      "Leaving before fire watch ends"
+    ],
+    [
+      "Using damaged leads",
+      "Exposing others to arc flash"
+    ],
+    [
+      "Using damaged plugs",
+      "Bypassing electrical protection"
+    ],
+    [
+      "Removing machine guards",
+      "Reaching into moving machinery"
+    ],
+    [
+      "Entering danger zone",
+      "Operating on unstable ground"
+    ],
+    [
+      "Standing under loads",
+      "Using damaged slings"
+    ],
+    [
+      "Entering unprotected trench",
+      "Stockpiling spoil at edge"
+    ],
+    [
+      "Reaching into machine",
+      "Leaving exposed sharp rebar"
+    ],
+    [
+      "Using tape as a guardrail",
+      "Removing covers without protection"
+    ],
+    [
+      "Working near unprotected edge",
+      "Using unapproved anchors"
+    ],
+    [
+      "Climbing guardrails",
+      "Ignoring overhead obstacles"
+    ],
+    [
+      "Using untagged scaffold",
+      "Removing braces"
+    ],
+    [
+      "Standing on prohibited top steps",
+      "Overreaching"
+    ],
+    [
+      "Relying only on stop button",
+      "Removing another person’s lock"
+    ],
+    [
+      "Opening pressurized lines",
+      "Standing in line of fire"
+    ],
+    [
+      "Entering without gas test",
+      "Attempting unplanned rescue"
+    ],
+    [
+      "Walking behind reversing vehicles",
+      "Crossing without looking"
+    ],
+    [
+      "Standing in loading zone",
+      "Moving unsecured loads"
+    ],
+    [
+      "Dragging cylinders",
+      "Storing near heat"
+    ],
+    [
+      "Mixing incompatible substances",
+      "Using unlabelled containers"
+    ],
+    [
+      "Entering exclusion zone",
+      "Using unapproved sources"
+    ],
+    [
+      "Pouring chemicals into drains",
+      "Leaving spills"
+    ],
+    [
+      "Ignoring signs",
+      "Moving warnings without permission"
+    ],
+    [
+      "Starting without briefing",
+      "Failing to reassess changes"
+    ]
+  ],
+  "lsr": [
+    [
+      "Work Permit",
+      [
+        "Use a work permit for non-routine work",
+        "Identify hazards, assess risks and implement controls",
+        "Jointly inspect the workplace and perform LMRA",
+        "Obtain formal authorization",
+        "Stop and reassess when conditions change"
+      ]
+    ],
+    [
+      "Energy Isolation",
+      [
+        "Identify and isolate energy; release stored energy and apply LOTOTO",
+        "Verify safeguarding by try-out",
+        "Mark line-break points and stay out of the line of fire",
+        "Apply personal locks",
+        "Verify restoration and leak tightness before restart"
+      ]
+    ],
+    [
+      "Confined Space Entry",
+      [
+        "Isolate energy and chemical sources",
+        "Test atmosphere before and during entry",
+        "Prepare an authorized rescue plan",
+        "Ensure all involved understand risks and controls",
+        "Obtain formal authorization",
+        "Use an authorized attendant"
+      ]
+    ],
+    [
+      "Working at Heights",
+      [
+        "Use suitable platform or fall protection where required, including fall risks within 1.8 m",
+        "Maintain three points of contact on ladders",
+        "Do not elevate workers using load-lifting equipment",
+        "Restrict access below",
+        "Implement rescue plan"
+      ]
+    ],
+    [
+      "Lifting and Hoisting",
+      [
+        "Assess risks and implement controls",
+        "Never stand under a suspended load",
+        "Barricade danger zone",
+        "Inspect lifting equipment, respect load limits and secure load"
+      ]
+    ],
+    [
+      "Overriding Safety Controls",
+      [
+        "Assess risks and mitigating measures",
+        "Approve maximum duration",
+        "Obtain authorization before override",
+        "Document and communicate",
+        "Verify restoration"
+      ]
+    ],
+    [
+      "Safe Working with Substances",
+      [
+        "Identify and communicate risks",
+        "Apply hierarchy of controls",
+        "Use prescribed PPE",
+        "Store and segregate correctly",
+        "Prepare emergency response"
+      ]
+    ],
+    [
+      "Fire and Explosion",
+      [
+        "Prevent combustible accumulation",
+        "Control ignition sources",
+        "Ensure grounding and bonding",
+        "Train fire prevention and response",
+        "For hot work: no work on operating equipment, remove flammables, gas test where required, obtain authorization and maintain fire watch"
+      ]
+    ],
+    [
+      "Transport and Warehouse Safety",
+      [
+        "Keep people clear of container door hazard zones",
+        "Immobilize trucks during loading",
+        "Secure loads",
+        "Separate people from vehicles",
+        "Use compliant transport equipment and seat belts",
+        "Stack and rack safely"
+      ]
+    ],
+    [
+      "Driving",
+      [
+        "Wear seat belt",
+        "Be fit to drive",
+        "Obey laws and speed limits",
+        "No alcohol or drugs",
+        "Do not participate in group/video or handheld calls while driving"
+      ]
+    ]
+  ],
+  "questions": [
+    [
+      "Conditions differ from the permit. What do you do?",
+      [
+        "Continue carefully",
+        "Stop, reassess and obtain authorization",
+        "Ask a colleague to proceed"
+      ],
+      1
+    ],
+    [
+      "Where should you stand during a lift?",
+      [
+        "Outside the lifting danger zone",
+        "Under the load",
+        "Near the hook"
+      ],
+      0
+    ],
+    [
+      "Scaffold has no safe-to-use tag. What now?",
+      [
+        "Use carefully",
+        "Inspect it yourself",
+        "Do not use; notify supervisor"
+      ],
+      2
+    ],
+    [
+      "Before confined space entry you need:",
+      [
+        "Helmet only",
+        "Permit, testing, attendant and rescue plan",
+        "Verbal approval"
+      ],
+      1
+    ],
+    [
+      "Unexpected leak during line breaking:",
+      [
+        "Stop and notify operations",
+        "Tighten without telling anyone",
+        "Ignore it"
+      ],
+      0
+    ]
+  ]
+}
