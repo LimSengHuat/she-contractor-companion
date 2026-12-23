@@ -347,6 +347,42 @@
       "Failing to reassess changes"
     ]
   ],
+  "pages": [
+    5,
+    7,
+    8,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    14,
+    15,
+    16,
+    16,
+    17,
+    18,
+    18,
+    19,
+    20,
+    20,
+    21,
+    21,
+    22,
+    23,
+    24,
+    24,
+    25,
+    26,
+    26,
+    27,
+    28,
+    28,
+    29,
+    29,
+    30
+  ],
   "lsr": [
     [
       "Work Permit",
@@ -449,6 +485,30 @@
         "Do not participate in group/video or handheld calls while driving"
       ]
     ]
+  ],
+  "rulepages": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "ruleicons": [
+    10,
+    24,
+    26,
+    20,
+    16,
+    9,
+    30,
+    11,
+    28,
+    27
   ],
   "questions": [
     [
